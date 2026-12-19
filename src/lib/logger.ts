@@ -26,7 +26,7 @@ function log(level: Level, message: string, meta: Record<string, unknown> = {}):
   if (level === "error" || level === "warn") {
     console.error(line);
   } else {
-    console.log(line);
+    console.info(line);
   }
 }
 

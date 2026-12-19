@@ -6,7 +6,20 @@ import reactHooks from "eslint-plugin-react-hooks";
 import reactRefresh from "eslint-plugin-react-refresh";
 
 export default tseslint.config(
-  { ignores: ["dist", ".astro", "node_modules"] },
+  {
+    // Former .eslintignore contents, moved in-config (ESLint 10 dropped file-based ignores).
+    ignores: [
+      "dist",
+      ".astro",
+      ".output",
+      "node_modules",
+      "*.config.js",
+      "*.config.mjs",
+      "*.config.ts",
+      ".vscode",
+      ".idea",
+    ],
+  },
   js.configs.recommended,
   ...tseslint.configs.recommended,
   ...eslintPluginAstro.configs.recommended,
@@ -37,7 +50,7 @@ export default tseslint.config(
           varsIgnorePattern: "^_",
         },
       ],
-      "no-console": ["warn", { allow: ["warn", "error"] }],
+      "no-console": ["warn", { allow: ["info", "warn", "error"] }],
     },
   },
 );

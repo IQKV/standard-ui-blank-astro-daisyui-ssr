@@ -12,6 +12,13 @@ export default defineConfig({
     }),
   ],
   output: "server",
+  vite: {
+    build: {
+      // DaisyUI emits legacy `:focusa` selectors in its prose styles, which
+      // crash lightningcss during CSS minification.
+      cssMinify: false,
+    },
+  },
   // TODO: re-enable once ingress propagates correct Origin/Host headers
   security: {
     checkOrigin: false,
