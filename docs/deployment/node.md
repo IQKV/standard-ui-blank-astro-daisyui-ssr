@@ -5,7 +5,7 @@ All pages explicitly set `export const prerender = true` to be statically pre-re
 
 ## Requirements
 
-- Node.js >= 22.13.0
+- Node.js >= 24
 - pnpm >= 10.33.2
 
 ## Environment Variables

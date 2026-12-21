@@ -1,4 +1,4 @@
-# Project Name 🚀
+# Project Name
 
 <!-- TEMPLATE: This README.template.md is a starter template. Copy parts into your real README.md and replace placeholders. -->
 
@@ -29,11 +29,11 @@
 
 </details>
 
-## :beginner: About
+## About
 
 Add a detailed introduction about the project here — what it does, who it is for, and what problem it solves.
 
-## 📚 Documentation
+## Documentation
 
 - [API Documentation](docs/api/README.md)
 - [Architecture Overview](docs/architecture/README.md)
@@ -52,7 +52,7 @@ Add a detailed introduction about the project here — what it does, who it is f
 
 ## Prerequisites
 
-- Node.js >= 22.13.0
+- Node.js >= 24
 - pnpm >= 10.33.2
 - Docker & Docker Compose (optional)
 
@@ -156,7 +156,7 @@ PUBLIC_SITE_URL=https://example.com
 ---
 
 <details>
-  <summary><strong>✅ Pre-publish checklist (remove in final README)</strong></summary>
+  <summary><strong>Pre-publish checklist (remove in final README)</strong></summary>
 
 - [ ] Title updated and logo added
 - [ ] Badges added (CI, license, node, pnpm)
@@ -172,7 +172,7 @@ PUBLIC_SITE_URL=https://example.com
 
 ---
 
-## 🧩 Boilerplate Architecture
+## Boilerplate Architecture
 
 - **Rendering**: Hybrid — static pre-rendering for content pages, SSR for dynamic routes and API endpoints
 - **Component model**: Astro components for layout and static markup; React islands for interactive UI
